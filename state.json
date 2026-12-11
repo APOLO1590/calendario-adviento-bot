@@ -1,4 +1,10 @@
 {
-  "products": {},
+  "products": {
+    "https://www.maquillajetrendyshop.com/caja-calendario-ninas-ccn2861/p": {
+      "name": "Caja Calendario Niñas Ref CCN2861",
+      "available": true,
+      "price": 40000
+    }
+  },
   "urls": []
 }
